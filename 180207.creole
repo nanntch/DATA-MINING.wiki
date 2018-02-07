@@ -1,1 +1,30 @@
-1
+```
+Supervised = predictive modeling / Association (ผ้าอ้อมกับเบียร์)
+IBM SPSS = เชื่อมกับข้อมูล
+CRISP-DM = process of data mining -> have empty folder for keep result
+* csv is standard fild
+```
+
+**PROCESS**
+```
+1. OBJECTIVE: How many type of Iris?
+2. DATA SELECTION: 
+ - Select icon Var. File
+ - Select file to input
+ - Check everything in data
+3. View table data
+ - Select icon Table from output tab
+ - Right click on data link to table (f2)
+ - Right click on table to show info (run)
+ - Know stat with Select icon Data Audit from output tab
+ * This program don't limit connect of data
+ -> Skewness = distribute of info
+ -> Outliers = different of info
+ -> Missing = If info is missing 
+4. DATA Pre Procesing
+
+```
+
+```
+every column have row
+```
